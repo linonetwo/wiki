@@ -1,12 +1,13 @@
+title: 自动扫描房屋内的物品和位置
 created: 20260409162603913
 creator: 林一二
-modified: 20260722082710962
+modified: 20261222092821144
 modifier: 林一二
 tags: 自动管理物资 任务
-title: 自动扫描房屋内的物品和位置
 tmo_priority: High
 tmo_taskState: New
 type: text/vnd.tiddlywiki
+_filepath: /data/user/0/ren.onetwo.tidgi.mobile.test/files/wikis/VKt1l29a3_B7BOIak-BP7/tiddlers/自动扫描房屋内的物品和位置.tid
 
 初步想法是部署多个摄像头，覆盖所有死角。用传统视觉模型（YOLO 等）或视觉语言模型来标注每一个可以储物的位置，扫描上面的物品加入列表管理。
 
@@ -17,6 +18,8 @@ type: text/vnd.tiddlywiki
 需要思考具体的方案，可以训练或微调自己的模型。
 
 问了[[王爽]]，他说不要用 SLAM 和 YOLO，这都是过时的方案了。现在就算是他们车企也都在用大模型了，他让我直接去折腾大模型，或者再看看 VLLM 做推理。
+
+之前怎么也找不到囤的替换牙刷头，只好又买了一副。今天怎么也找不到洗鼻壶的喷头，四处找居然在柜子里找到了替换牙刷头，又找了很久才在一个关闭的柜子里找到了另一副洗鼻壶。
 
 !! 确定能力边界
 
