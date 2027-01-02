@@ -8,4 +8,4 @@ plugin-type: plugin
 stability: STABILITY_1_EXPERIMENTAL
 title: $:/plugins/wikilabs/palette-watch
 type: application/json
-version: 0.9.1
+version: 0.10.0
